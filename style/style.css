@@ -1,0 +1,225 @@
+div {
+  background-color: bisque;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+span {
+  background-color: burlywood;
+  padding: 5px;
+  margin: 5px;
+  display: inline;
+  margin-bottom: 15px;
+}
+
+p {
+  background-color: azure;
+  padding: 10px;
+}
+
+.card {
+  display: block;
+  background-color: burlywood;
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 200px;
+}
+
+.tag {
+  display: inline;
+  background-color: aquamarine;
+  padding: 10px;
+  width: 200px;
+}
+
+.flex-container {
+  display: flex;
+  gap: 10px;
+  background-color: #eee;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.flex-item {
+  background-color: salmon;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+}
+
+.box-example {
+  box-sizing: border-box;
+  background-color: rgba(47, 79, 79, 0.779);
+  width: 200px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.conteiner {
+  width: 200px;
+  height: 40px;
+  margin-right: 15px;
+  border: 2px solid black;
+  background-color: rgb(208, 191, 148);
+  float: left;
+}
+
+.text-conteiner {
+  border: 1px solid plum;
+  background-color: cornsilk;
+
+}
+
+.box1 {
+  width: 200px;
+  height: 100px;
+  background-color: lightcoral;
+  float: left;
+  margin-right: 15px;
+  border: 2px solid darkred;
+  padding: 10px;
+}
+
+.box2 {
+  width: 200px;
+  height: 100px;
+  background-color: lightseagreen;
+  float: left;
+  margin-right: 15px;
+  border: 2px solid teal;
+  padding: 10px;
+}
+
+.clear-both {
+  clear: both;
+  background-color: lightgoldenrodyellow;
+  border: 1px dashed orange;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.box-v {
+  width: 200px;
+  height: 60px;
+  border: 2px solid #0077cc;
+  background-color: #e0f0ff;
+  padding: 10px;
+  overflow: visible;
+  margin-bottom: 20px;
+}
+
+.box-h {
+  width: 200px;
+  height: 60px;
+  border: 2px solid #cc5500;
+  background-color: #fff3e0;
+  padding: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.box-s {
+  width: 200px;
+  height: 60px;
+  border: 2px solid #4caf50;
+  background-color: #e8f5e9;
+  padding: 10px;
+  overflow: scroll;
+  margin-bottom: 20px;
+}
+
+.box-v {
+  width: 200px;
+  height: 60px;
+  border: 2px solid #4caf50;
+  background-color: #e8f5e9;
+  padding: 10px;
+  overflow: visible;
+  margin-bottom: 20px;
+}
+
+.label1 {
+  height: 50px;
+  background-color: pink;
+  color: #e0f0ff;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: static;
+}
+
+.label2 {
+  height: 50px;
+  background-color: pink;
+  color: #e0f0ff;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  opacity: 0.75;
+}
+
+.label3 {
+  height: 50px;
+  background-color: pink;
+  color: #e0f0ff;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.9;
+  position: fixed;
+  top: 50px;
+  right: 50px;
+  bottom: 50px;
+  left: 50px;
+}
+
+.label4 {
+height: 50px;
+  background-color: pink;
+  color: #e0f0ff;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.9;
+  position: relative;
+  top: 20px;
+  left:0px;
+}
+
+.label5 {
+  height: 50px;
+  background-color: lightblue;
+  color: #000;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.95;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.fixed-box {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: crimson;
+  color: white;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.sticky-box {
+  position: sticky;
+  top: 40px; 
+  background: royalblue;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 60px;
+}
